@@ -1,0 +1,14 @@
+{
+    "files.associations": {
+        "xstring": "cpp",
+        "iostream": "cpp",
+        "mutex": "cpp",
+        "iosfwd": "cpp",
+        "thread": "cpp",
+        "ostream": "cpp",
+        "condition_variable": "cpp",
+        "fstream": "cpp",
+        "iomanip": "cpp",
+        "vector": "cpp"
+    }
+}
